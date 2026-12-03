@@ -21,17 +21,17 @@ OAuth, Web LLM attacks.
 | SQL injection | [sql-injection/](./sql-injection/) | 2 |
 | Access control | [access-control/](./access-control/) | 13 |
 | Authentication | [authentication/](./authentication/) | 14 |
-| Cross-site scripting | [cross-site-scripting/](./cross-site-scripting/) | 28|
+| Cross-site scripting | [cross-site-scripting/](./cross-site-scripting/) | 30|
 
 ## Progress
 
 | Metric | Count |
 |---|---|
-| Labs solved | 57 |
-| Writeups published | 57 |
+| Labs solved | 59 |
+| Writeups published | 59 |
 | Apprentice complete topics | 23 |
 | Practicioner complete topics | 29 |
-| Expert complete topics | 5|
+| Expert complete topics | 7|
 
 
 Rule: the index reflects files that exist, not labs solved. A solved lab
