@@ -30,15 +30,15 @@ Labs, notes, and takeaways for Cross-Site Scripting vulnerabilities: Reflected, 
 - [x] Reflected XSS into a template literal with angle brackets, single, double quotes, backslash and backticks Unicode-escaped — [writeup](./21-reflected-template-literal-unicode-escaped.md)
 - [x] Exploiting cross-site scripting to steal cookies — [writeup](./22-exploiting-xss-to-steal-cookies.md)
 - [x] Exploiting cross-site scripting to capture passwords — [writeup](./23-exploiting-xss-to-capture-passwords.md)
-- [ ] Exploiting XSS to bypass CSRF defenses — [writeup](./24-exploiting-xss-to-bypass-csrf-defenses.md)
-- [ ] Reflected XSS protected by very strict CSP, with dangling markup attack — [writeup](./25-reflected-strict-csp-dangling-markup.md)
+- [x] Exploiting XSS to bypass CSRF defenses — [writeup](./24-exploiting-xss-to-bypass-csrf-defenses.md)
+- [x] Reflected XSS protected by very strict CSP, with dangling markup attack — [writeup](./25-reflected-strict-csp-dangling-markup.md)
 
 ### Expert
 - [ ] Reflected XSS with AngularJS sandbox escape without strings — [writeup](./26-reflected-angularjs-sandbox-without-strings.md)
 - [ ] Reflected XSS with AngularJS sandbox escape and CSP — [writeup](./27-reflected-angularjs-sandbox-and-csp.md)
 - [x] Reflected XSS with event handlers and href attributes blocked — [writeup](./28-reflected-event-handlers-href-attributes-blocked.md)
 - [x] Reflected XSS in a JavaScript URL with some characters blocked — [writeup](./29-reflected-js-url-characters-blocked.md)
-- [ ] Reflected XSS protected by CSP, with CSP bypass — [writeup](./30-reflected-csp-bypass.md)
+- [x] Reflected XSS protected by CSP, with CSP bypass — [writeup](./30-reflected-csp-bypass.md)
 
 ## Takeaways
 
