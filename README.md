@@ -11,6 +11,7 @@ programs with public disclosure. Nothing from private or restricted programs.
 - [SQL injection](./portswigger/sql-injection/)
 - [Authentication Vulnerabilities](./portswigger/authentication/)
 - [Access Control](./portswigger/access-control/)
+- [Cross-site request forgery](./portswigger/CSRF/)
 
 ### Methodology
 - [Web app checklist](./methodology/checklist-web-app.md)
