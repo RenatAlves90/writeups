@@ -34,8 +34,8 @@ Labs, notes, and takeaways for Cross-Site Scripting vulnerabilities: Reflected, 
 - [x] Reflected XSS protected by very strict CSP, with dangling markup attack — [writeup](./25-reflected-strict-csp-dangling-markup.md)
 
 ### Expert
-- [ ] Reflected XSS with AngularJS sandbox escape without strings — [writeup](./26-reflected-angularjs-sandbox-without-strings.md)
-- [ ] Reflected XSS with AngularJS sandbox escape and CSP — [writeup](./27-reflected-angularjs-sandbox-and-csp.md)
+- [x] Reflected XSS with AngularJS sandbox escape without strings — [writeup](./26-reflected-angularjs-sandbox-without-strings.md)
+- [x] Reflected XSS with AngularJS sandbox escape and CSP — [writeup](./27-reflected-angularjs-sandbox-and-csp.md)
 - [x] Reflected XSS with event handlers and href attributes blocked — [writeup](./28-reflected-event-handlers-href-attributes-blocked.md)
 - [x] Reflected XSS in a JavaScript URL with some characters blocked — [writeup](./29-reflected-js-url-characters-blocked.md)
 - [x] Reflected XSS protected by CSP, with CSP bypass — [writeup](./30-reflected-csp-bypass.md)
