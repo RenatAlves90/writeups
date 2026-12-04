@@ -5,12 +5,12 @@ Labs, notes, and takeaways for Cross-Site Request Forgery vulnerabilities and de
 ## Labs
 
 ### Apprentice
-- [ ] CSRF vulnerability with no defenses — [writeup](./01-csrf-vulnerability-with-no-defenses.md)
+- [x] CSRF vulnerability with no defenses — [writeup](./01-csrf-vulnerability-with-no-defenses.md)
 
 ### Practitioner
-- [ ] CSRF where token validation depends on request method — [writeup](./02-csrf-token-validation-depends-on-request-method.md)
-- [ ] CSRF where token validation depends on token being present — [writeup](./03-csrf-token-validation-depends-on-token-being-present.md)
-- [ ] CSRF where token is not tied to user session — [writeup](./04-csrf-token-not-tied-to-user-session.md)
+- [x] CSRF where token validation depends on request method — [writeup](./02-csrf-token-validation-depends-on-request-method.md)
+- [x] CSRF where token validation depends on token being present — [writeup](./03-csrf-token-validation-depends-on-token-being-present.md)
+- [x] CSRF where token is not tied to user session — [writeup](./04-csrf-token-not-tied-to-user-session.md)
 - [ ] CSRF where token is tied to non-session cookie — [writeup](./05-csrf-token-tied-to-non-session-cookie.md)
 - [ ] CSRF where token is duplicated in cookie — [writeup](./06-csrf-token-duplicated-in-cookie.md)
 - [ ] SameSite Lax bypass via method override — [writeup](./07-samesite-lax-bypass-via-method-override.md)
