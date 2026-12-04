@@ -22,15 +22,16 @@ OAuth, Web LLM attacks.
 | Access control | [access-control/](./access-control/) | 13 |
 | Authentication | [authentication/](./authentication/) | 14 |
 | Cross-site scripting | [cross-site-scripting/](./cross-site-scripting/) | 29|
+| CSRF | [CSRF/](./CSRF/) | 6|
 
 ## Progress
 
 | Metric | Count |
 |---|---|
-| Labs solved | 58 |
-| Writeups published | 58 |
-| Apprentice complete topics | 23 |
-| Practicioner complete topics | 29 |
+| Labs solved | 64 |
+| Writeups published | 64 |
+| Apprentice complete topics | 24 |
+| Practicioner complete topics | 34 |
 | Expert complete topics |6|
 
 
