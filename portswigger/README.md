@@ -30,9 +30,9 @@ OAuth, Web LLM attacks.
 |---|---|
 | Labs solved | 64 |
 | Writeups published | 64 |
-| Apprentice complete topics | 24 |
-| Practitioner complete topics | 34 |
-| Expert complete topics |6|
+| Apprentice complete labs | 24 |
+| Practitioner complete labs | 34 |
+| Expert complete labs |6|
 
 
 Rule: the index reflects files that exist, not labs solved. A solved lab
