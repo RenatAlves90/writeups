@@ -7,7 +7,6 @@ programs with public disclosure. Nothing from private or restricted programs.
 ## Index
 
 ### PortSwigger Academy
-- [Access control](./portswigger/access-control/) — vertical/horizontal escalation, IDOR, mass assignment
 - [SQL injection](./portswigger/sql-injection/)
 - [Authentication Vulnerabilities](./portswigger/authentication/)
 - [Access Control](./portswigger/access-control/)
