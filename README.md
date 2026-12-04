@@ -17,8 +17,6 @@ programs with public disclosure. Nothing from private or restricted programs.
 - [Web app checklist](./methodology/checklist-web-app.md)
 - [Recon checklist](./methodology/checklist-recon.md)
 - [Report template](./methodology/report-template.md)
-- [Accounts & handles registry](./methodology/accounts.md)
-
 
 ## Notes
 
