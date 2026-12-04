@@ -42,7 +42,7 @@ Rule: **scope first, tool later.**
 
 - [ ] `katana` with `-jc` (parse from JS) on all living hosts
 - [ ] `gau --subs` + `waybackurls` for historical URLs
-- [] Merge + dedupe
+- [ ] Merge + dedupe
 - [ ] Extract **parameters** (`grep `=")-are the raw material of IDOR/XSS/SSRF
 - [ ] Extract **JS** files and look for endpoints, keys, tokens, internal rolls
 - [ ] Extract sensitive files: `.env`, `.git/config`, `.bak`, `.old`, `.zip`, `.sql`, `swagger.json`, `actuator`
