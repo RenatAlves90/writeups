@@ -31,7 +31,7 @@ OAuth, Web LLM attacks.
 | Labs solved | 64 |
 | Writeups published | 64 |
 | Apprentice complete topics | 24 |
-| Practicioner complete topics | 34 |
+| Practitioner complete topics | 34 |
 | Expert complete topics |6|
 
 
