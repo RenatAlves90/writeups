@@ -44,11 +44,11 @@ Rule: **scope first, tool later.**
 - [ ] `gau --subs` + `waybackurls` for historical URLs
 - [ ] Merge + dedupe
 - [ ] Extract **parameters** (`grep `=")-are the raw material of IDOR/XSS/SSRF
-- [ ] Extract **JS** files and look for endpoints, keys, tokens, internal rolls
+- [ ] Extract **JS** files and look for endpoints, keys, tokens, internal routes
 - [ ] Extract sensitive files: `.env`, `.git/config`, `.bak`, `.old`, `.zip`, `.sql`, `swagger.json`, `actuator`
 - [ ] Run `nuclei` by severity; read each match **manually** before reporting
 
-## 4. Screening than the pipeline spits
+## 4. Screening that the pipeline spits
 
 For each item, decide: **is it a bug, is it noise, or is it a clue?**
 
